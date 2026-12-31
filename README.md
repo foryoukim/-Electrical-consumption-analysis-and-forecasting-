@@ -1,4 +1,3 @@
-# Electrical-consumption-analysis-and-forecasting
 # Electricity consumption forecasting in Switzerland
 
 ## Question
