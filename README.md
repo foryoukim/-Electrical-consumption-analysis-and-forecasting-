@@ -7,7 +7,7 @@ Can we forecast Switzerland’s hourly electricity consumption for the next day?
 ## Data source
 
 [Open Power System Data](https://data.open-power-system-data.org/time_series/2020-10-06/), `time_series_60min_singleindex.csv`, version 2020-10-06, column `CH_load_actual_entsoe_transparency` (MW).
-Period: 01/01/2015 to 30/09/2020 (UTC dates). Checks and charts are in [donnees.md](https://www.google.com/search?q=donnees.md).
+Period: 01/01/2015 to 30/09/2020 (UTC dates). Checks and charts are in [data.md](data.md).
 
 ## Method
 
