@@ -40,4 +40,4 @@ python -m streamlit run app.py
 
 ```
 
-Select a date in 2019 to display the three curves and the day’s errors. The app reads [previsions_2019.csv](https://www.google.com/search?q=previsions_2019.csv) directly. To regenerate this file from [conso_ch.csv](https://www.google.com/search?q=conso_ch.csv), run `python modele.py`.
+Select a date in 2019 to display the three curves and the day’s errors. The app reads [previsions_2019.csv](https://www.google.com/search?q=previsions_2019.csv) directly. To regenerate this file from [conso_ch.csv](conso_ch.csv), run `python modele.py`.
