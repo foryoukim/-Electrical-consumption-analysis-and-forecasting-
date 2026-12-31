@@ -1,1 +1,1 @@
-# -Electrical-consumption-analysis-and-forecasting-
+# Electrical-consumption-analysis-and-forecasting
